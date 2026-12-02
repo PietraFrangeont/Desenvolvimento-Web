@@ -4,8 +4,20 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Pietra Valentina 2.0</title>
+    <title>Pietra Valentina</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <style>
+
+        .ajuste-scroll{
+            scroll-margin-top: 88px;
+        }
+
+
+    </style>
+
+
 </head>
 
 <body>
@@ -14,14 +26,13 @@
 
         <div class="container">
 
-            <a class="navbar-brand fw-bold" href="#"> <span class="text-info">Pietra</span> Valentina 2.0</a>
+            <a class="navbar-brand fw-bold" href=""><span class="text-info">Pietra</span> Valentina 2.0</a>
 
             <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="menu">
-
                 <ul class="navbar-nav ms-auto">
 
                     <li class="nav-item">
@@ -29,11 +40,11 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">O que eu fiz</a>
+                        <a class="nav-link" href="#estatisticas">O que eu já sei</a>
                     </li>
 
                     <li class="nav-item">
-                        <a class="nav-link" href="#">Sobre mim</a>
+                        <a class="nav-link" href="#sobre-mim">Sobre mim</a>
                     </li>
 
                     <li class="nav-item">
@@ -41,145 +52,227 @@
                     </li>
 
                     <li class="nav-item">
-                        <a class="btn btn-primary" href="#">Projetos</a>
+                        <a class="btn btn-primary" href="#projetos">Projetos</a>
                     </li>
 
                 </ul>
-
             </div>
 
         </div>
 
     </nav>
 
-    <!-- SEÇÃO DO HEROI -->
-
-    <section class="bg-light">
+    <!-- SEÇÃO DO HERÓI -->
+    <section class="">
 
         <div class="container">
-
 
             <div class="row pt-md-5 align-items-end">
 
                 <div class="col-lg-5 pb-5">
-
                     <h1 class="display-3 fw-bold lh-1">
-
-                        Coisas que construi
-                        <span class="text-info">enquanto aprendia!</span>
-
+                        Coisas que construí <span class="text-info">enquanto aprendia!</span>
                     </h1>
 
-
-                    <p class="lead mt-4">
-                        Sou estudante de Desenvolvimento de Sistemas no IFPR. Aqui estão alguns dos projetos que
-                        desenvolvi ao longa da disciplina de Desenvolvimento Web.
-                    </p>
+                    <p class="lead mt-4">Sou estudante de Desenvolvimento de Sistemas no IFPR. Aqui estão os projetos
+                        que criei ao longo do curso.</p>
 
                     <div class="mt-5 d-flex gap-3 flex-wrap">
 
-                        <a class="btn btn-primary btn-lg px-4 " href="">Ver meus projetos</a>
+                        <a class="btn btn-primary btn-lg px-4" href="">Ver meus projetos</a>
                         <a class="btn btn-outline-primary btn-lg px-4" href="">Quem sou eu</a>
 
                     </div>
-
                 </div>
 
-
-                <div class="col-lg-7 pb-5">
-
+                <div class="col-lg-7">
                     <img class="img-fluid"
                         src="https://raw.githubusercontent.com/desenWeb-2026/portifolio2.0/refs/heads/main/heroes.png"
-                        alt="estudantes">
-
-
+                        alt="Estudantes de TDS">
                 </div>
 
             </div>
 
         </div>
 
-
     </section>
 
-    <!-- SEÇÃO DE ESTATÍSTICAS -->
 
-    <section class="py-5">
+    <!-- SEÇÃO DE ESTATÍSTICAS -->
+    <section class="py-5 ajuste-scroll" id="estatisticas">
 
         <div class="container">
-
             <div class="row text-center g-4">
 
                 <div class="col-6 col-md-3">
-
-                    <h2 class="display-5 fw-bolds text-primary">8+</h2>
+                    <h2 class="display-5 fw-bold text-primary">8+</h2>
                     <p>tecnologias exploradas</p>
-
                 </div>
 
                 <div class="col-6 col-md-3">
-
-                    <h2 class="display-5 fw-bolds text-primary">8+</h2>
+                    <h2 class="display-5 fw-bold text-primary">8+</h2>
                     <p>tecnologias exploradas</p>
-
                 </div>
 
                 <div class="col-6 col-md-3">
-
-                    <h2 class="display-5 fw-bolds text-primary">8+</h2>
+                    <h2 class="display-5 fw-bold text-primary">8+</h2>
                     <p>tecnologias exploradas</p>
-
                 </div>
 
                 <div class="col-6 col-md-3">
-
-                    <h2 class="display-5 fw-bolds text-primary">8+</h2>
+                    <h2 class="display-5 fw-bold text-primary">8+</h2>
                     <p>tecnologias exploradas</p>
-
                 </div>
-
 
             </div>
-
         </div>
 
     </section>
 
 
     <!-- PROJETOS -->
-
-    <section class="py-5">
+    <section class="py-5 ajuste-scroll" id="projetos">
 
         <div class="container">
-
-
             <div class="text-center">
-                <h2 class="display-5 fw-bold ">Meus Projetos</h2>
-                <p class="text-secondary lead">Aqui estão alguns dos projetos que desenvolvi durante as aulas.</p>
+                <h2 class="display-5 fw-bold">O que eu desenvolvi</h2>
+                <p class="text-secondary lead">
+                    Projetos acadêmicos, feitos do zero, durante as aulas - Com muitos erros, acertos e muita vontade de
+                    aprender!
+                </p>
             </div>
-
-            <!-- CARDS -->
 
             <div class="row">
 
-                <div class="col-md-6 col-lg-4">
+                <!-- CARDS DE PROJETOS 1-->
+                <div class="col-md-6 col-lg-4 mb-4"> <!-- BREAKPOINTS -->
 
-                    <div class="card"">
+                    <div class="card">
 
-                        <img src="" class="card-img-top" alt="">
+                        <img src="https://opengraph.githubassets.com/1/PietraFrangeont/pokedex" class="card-img-top"
+                            alt="...">
 
                         <div class="card-body">
 
-                            <h5 class="card-title">Card title</h5>
+                            <span class="badge rounded-pill text-bg-primary mb-3">FRONTEND</span>
 
-                            <p class="card-text">Some quick example text to build on the card title and make up the bulk
-                                of the card’s content.</p>
+                            <h4 class="card-title fw-bold">POKEDEX</h4>
 
-                            <a href="#" class="btn btn-primary">Go somewhere</a>
+                            <p class="card-text text-secondary my-4 ">Site feito para aprender a usar APIs e JSON.</p>
+
+                            <div class="d-flex gap-3">
+
+                                <a href="https://pietrafrangeont.github.io/pokedex/"
+                                    class="btn btn-primary flex-fill">Ver o projeto</a>
+
+                                <a href="https://github.com/PietraFrangeont/pokedex"
+                                    class="btn btn-outline-dark">Github</a>
+
+                            </div>
 
                         </div>
-
                     </div>
+
+                </div>
+
+                <!-- CARDS DE PROJETOS 2-->
+                <div class="col-md-6 col-lg-4 mb-4"> <!-- BREAKPOINTS -->
+
+                    <div class="card">
+
+                        <img src="https://opengraph.githubassets.com/1/PietraFrangeont/pokedex" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-primary mb-3">FRONTEND</span>
+
+                            <h4 class="card-title fw-bold">POKEDEX</h4>
+
+                            <p class="card-text text-secondary my-4 ">Site feito para aprender a usar APIs e JSON.</p>
+
+                            <div class="d-flex gap-3">
+
+                                <a href="https://pietrafrangeont.github.io/pokedex/"
+                                    class="btn btn-primary flex-fill">Ver o projeto</a>
+
+                                <a href="https://github.com/PietraFrangeont/pokedex"
+                                    class="btn btn-outline-dark">Github</a>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- CARDS DE PROJETOS 3 -->
+                <div class="col-md-6 col-lg-4 mb-4"> <!-- BREAKPOINTS -->
+
+                    <div class="card">
+
+                        <img src="https://opengraph.githubassets.com/1/PietraFrangeont/pokedex" class="card-img-top"
+                            alt="...">
+
+                        <div class="card-body">
+
+                            <span class="badge rounded-pill text-bg-primary mb-3">FRONTEND</span>
+
+                            <h4 class="card-title fw-bold">POKEDEX</h4>
+
+                            <p class="card-text text-secondary my-4 ">Site feito para aprender a usar APIs e JSON.</p>
+
+                            <div class="d-flex gap-3">
+
+                                <a href="https://pietrafrangeont.github.io/pokedex/"
+                                    class="btn btn-primary flex-fill">Ver o projeto</a>
+
+                                <a href="https://github.com/PietraFrangeont/pokedex"
+                                    class="btn btn-outline-dark">Github</a>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
+
+    <!-- SEÇÃO SOBRE MIM -->
+    <section class="py-5 ajuste-scroll" id="sobre-mim">
+
+        <div class="container">
+
+            <div class="row align-items-center g-5">
+
+                <!-- IMAGEM -->
+                <div class="col-lg-6">
+
+                    <img src="https://i.pinimg.com/736x/cf/c7/22/cfc7222159c18484a289411882894d7c.jpg"
+                        class="img-fluid rounded-4 shadow" alt="lili <3">
+
+                </div>
+
+                <!-- TEXTO -->
+                <div class="col-lg-6">
+
+                    <h2 class="display-5 fw-bold">Estudante. Esforçada. Dedicada. Programando meu caminho!</h2>
+
+                    <p class="text-secondary">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis illum, ratione suscipit veritatis minima unde quaerat, nihil dicta rem alias eveniet provident, dolorem repellendus dolorum ex ipsum blanditiis dolore optio.
+                    Atque consectetur minus officia cumque sapiente. Ut quis assumenda doloremque id corporis. Molestias esse possimus fugit quos, maxime libero vitae delectus fuga totam sapiente mollitia commodi repellendus magni omnis qui.</p>
+
+                    <p class="text-secondary">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nobis illum, ratione suscipit veritatis minima unde quaerat, nihil dicta rem alias eveniet provident, dolorem repellendus dolorum ex ipsum blanditiis dolore optio.</p>
+
+
+                    <a class="btn btn-primary" href="#projetos">Ver projetos</a>
 
                 </div>
 
@@ -187,14 +280,25 @@
 
         </div>
 
-
-
-
-
     </section>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+ <!-- RODAPÉ -->
 
+    <footer class="bg-dark text-white py-5">
+
+        <div class="container">
+
+            <div class="row">
+
+               <marquee behavior="scroll" direction="left">feito com muito amor durante as aulas de desenvolvimento web do IFPR <span> ♥️ </span> </marquee>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
